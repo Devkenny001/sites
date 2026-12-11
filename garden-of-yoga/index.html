@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Garden of Yoga | Iyengar Yoga in La Grange, IL (website concept)</title>
+<meta name="description" content="Website concept for Garden of Yoga, Iyengar and hatha yoga in La Grange, Illinois, since 1983.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%234f6f35'/%3E%3Cpath d='M16 7c2.5 3 3.5 6 3.5 9S18 22 16 24c-2-2-3.5-5-3.5-8S13.5 10 16 7z' fill='%23f7f3ea'/%3E%3C/svg%3E">
+<style>
+body{margin:0}
+.goy{
+  /* ---------- THEME TOKENS (edit only this block to re-theme) ---------- */
+  --bg:#f7f3ea; --bg2:#ede6d6; --surf:#fffdf8;
+  --ink:#1d2a1b; --ink-rgb:29,42,27; --muted:#56604f;
+  --acc:#4f6f35; --acc-rgb:79,111,53; --on:#ffffff;      /* garden green, from the studio logo */
+  --leaf:#a9c47f; --leaf-rgb:169,196,127;                  /* soft leaf, highlighter and accents on dark */
+  --dark:#162016; --dark2:#1f2b1e; --dark-rgb:22,32,22; --on-dark:#f3efe4;
+  --line:rgba(29,42,27,.12); --line2:rgba(29,42,27,.22);
+  --shadow:0 1px 2px rgba(22,32,22,.06),0 24px 48px -28px rgba(22,32,22,.38);
+  --disp:"Fraunces",Georgia,"Times New Roman",serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --r:20px; --rbtn:999px;
+  --ease:cubic-bezier(.16,1,.3,1);
+  /* -------------------------------------------------------------------- */
+}
+.goy,.goy *,.goy *::before,.goy *::after{box-sizing:border-box;margin:0;padding:0}
+.goy{position:relative;font-family:var(--body);font-size:16px;line-height:1.6;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:clip}
+.goy a{color:inherit;text-decoration:none}.goy ul,.goy ol{list-style:none}.goy img,.goy video{display:block;max-width:100%}
+.goy svg{flex:none;display:block}.goy button,.goy input,.goy select,.goy textarea{font:inherit;color:inherit}.goy button{background:none;border:0;cursor:pointer}
+.goy :focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+.goy .w{width:100%;max-width:1220px;margin-inline:auto;padding-inline:20px}
+@media(min-width:768px){.goy .w{padding-inline:32px}}@media(min-width:1100px){.goy .w{padding-inline:40px}}
+.goy h1,.goy h2,.goy h3{font-family:var(--disp);font-weight:500;line-height:1.08;letter-spacing:-.015em;color:inherit}
+.goy em{font-style:italic;font-weight:400;color:var(--acc)}
+.goy .dk em{color:var(--leaf)}
+.goy section[id]{scroll-margin-top:76px}
+
+/* concept bar */
+.goy .cbar{position:relative;z-index:60;display:flex;align-items:center;justify-content:center;gap:6px 12px;flex-wrap:wrap;padding:8px 16px;background:var(--dark);color:rgba(243,239,228,.86);font-size:12.5px;text-align:center;line-height:1.35}
+.goy .cbar b{color:var(--leaf);font-weight:600}
+
+/* header */
+.goy .hd{position:absolute;left:0;right:0;z-index:50;color:#fff;transition:background .35s,box-shadow .35s,color .35s}
+.goy .hd.fx{position:fixed;top:0;background:rgba(247,243,234,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--ink);box-shadow:0 10px 30px -22px rgba(0,0,0,.45);animation:goy-drop .5s var(--ease)}
+@keyframes goy-drop{from{transform:translateY(-100%)}}
+.goy .hdr{display:flex;align-items:center;justify-content:space-between;gap:14px;height:74px}
+.goy .logo{display:flex;align-items:center;gap:10px;min-width:0}
+.goy .mark{display:grid!important;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--acc);color:#fff;flex:none}.goy .mark svg{width:22px;height:22px}
+.goy .lt{display:grid;line-height:1.05;min-width:0}.goy .lt b{font-family:var(--disp);font-weight:600;font-size:20px;white-space:nowrap}.goy .lt small{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;opacity:.75;margin-top:3px;white-space:nowrap}
+.goy .nl{display:none;gap:28px;font-size:15px;font-weight:500}.goy .nl a{opacity:.86;transition:opacity .2s}.goy .nl a:hover{opacity:1}
+.goy .hr{display:flex;align-items:center;gap:10px}
+.goy .callb{display:none;align-items:center;gap:8px;font-weight:600;font-size:15px}.goy .callb svg{width:18px;height:18px}
+.goy .menub{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px;border-radius:99px;border:1.5px solid currentColor;font-weight:600;font-size:14px}.goy .menub svg{width:18px;height:18px}
+@media(min-width:1024px){.goy .nl,.goy .callb{display:flex}.goy .menub{display:none}}
+@media(max-width:420px){.goy .lt small{display:none}.goy .hd .btn--sm{display:none}}
+/* full screen menu */
+.goy .mnu{position:fixed;inset:0;z-index:90;background:var(--dark);color:var(--on-dark);display:flex;flex-direction:column;padding:22px 24px calc(28px + env(safe-area-inset-bottom));opacity:0;visibility:hidden;transition:opacity .35s,visibility 0s .35s}
+.goy.menu-on .mnu{opacity:1;visibility:visible;transition:opacity .35s}
+.goy .mnu .x{align-self:flex-end;display:grid!important;place-items:center;width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(243,239,228,.35)}.goy .mnu .x svg{width:20px;height:20px}
+.goy .mnu nav{display:grid;gap:6px;margin:auto 0}.goy .mnu nav a{font-family:var(--disp);font-size:clamp(34px,9vw,52px);line-height:1.15}
+.goy .mnu nav a:hover{color:var(--leaf)}
+.goy .mnu .mf{display:grid;gap:10px}
+
+/* buttons */
+.goy .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:var(--rbtn);font-weight:600;font-size:16px;line-height:1.1;text-align:center;border:1.5px solid transparent;transition:transform .3s var(--ease),box-shadow .3s,background .25s,border-color .25s,color .25s}
+.goy .btn svg{width:18px;height:18px;transition:transform .3s var(--ease)}.goy .btn:hover{transform:translateY(-2px)}.goy .btn:hover svg{transform:translateX(3px)}
+.goy .btn--acc{background:var(--acc);color:var(--on);box-shadow:0 16px 32px -16px rgba(var(--acc-rgb),.9)}
+.goy .btn--leaf{background:var(--leaf);color:var(--dark)}
+.goy .btn--ghost{border-color:currentColor}
+.goy .btn--sm{min-height:42px;padding:0 18px;font-size:14px}
+.goy .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+@media(max-width:559px){.goy .ctas .btn{width:100%}}
+
+/* type */
+.goy .kick{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
+.goy .kick::before{content:"";width:22px;height:1.5px;background:currentColor}
+.goy .dk .kick{color:var(--leaf)}
+.goy .h2{margin-top:14px;font-size:clamp(34px,5.2vw,60px);text-wrap:balance}
+.goy .lead{margin-top:16px;max-width:60ch;font-size:17.5px;color:var(--muted)}
+.goy .dk .lead{color:rgba(243,239,228,.75)}
+.goy .head{max-width:760px;margin:0 auto 46px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.goy .head .lead{margin-inline:auto}
+.goy .ul{position:relative;display:inline-block;white-space:nowrap}
+.goy .uls{position:absolute;left:-3%;bottom:-.1em;width:106%;height:.32em;overflow:visible;fill:none;pointer-events:none}
+.goy .uls path{stroke:var(--leaf);stroke-width:4px;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.1s .3s cubic-bezier(.65,0,.35,1)}
+.goy .ul.in .uls path{stroke-dashoffset:0}
+.goy .hl{background:linear-gradient(transparent 58%,rgba(var(--leaf-rgb),.45) 58%,rgba(var(--leaf-rgb),.45) 92%,transparent 92%) no-repeat 0 0/0% 100%;transition:background-size 1.1s .35s cubic-bezier(.65,0,.35,1)}
+.goy .hl.in{background-size:100% 100%}
+.goy .dk .hl{color:#fff;background-image:linear-gradient(transparent 58%,rgba(var(--leaf-rgb),.35) 58%,rgba(var(--leaf-rgb),.35) 92%,transparent 92%)}
+
+/* sections */
+.goy .sec{padding-block:84px}@media(min-width:1024px){.goy .sec{padding-block:120px}}
+.goy .alt{background:var(--bg2)}
+.goy .dk{background:var(--dark);color:var(--on-dark)}
+.goy .card{position:relative;background:var(--surf);border:1.5px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);transition:transform .5s var(--ease),border-color .3s,box-shadow .4s}
+.goy .card::after{content:"";position:absolute;inset:-1.5px;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(var(--leaf-rgb),.18),transparent 60%)}
+.goy .card:hover{transform:translateY(-6px);border-color:rgba(var(--acc-rgb),.45)}.goy .card:hover::after{opacity:1}
+.goy .ck{display:grid!important;place-items:center;flex:none;width:26px;height:26px;border-radius:50%;background:var(--acc);color:#fff}.goy .ck svg{width:14px;height:14px}
+.goy .dk .ck{background:var(--leaf);color:var(--dark)}
+
+/* hero */
+.goy .hero{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:var(--dark);min-height:min(100svh,940px);display:flex;flex-direction:column}
+.goy .hbg{position:absolute;inset:0;z-index:-2;background:var(--dark) center/cover no-repeat;transform:scale(1.06);animation:goy-zoom 16s ease-out forwards}
+@keyframes goy-zoom{to{transform:scale(1)}}
+.goy .hv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s ease}.goy .hv.on{opacity:1}
+.goy .hsh{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,22,14,.72) 0%,rgba(14,22,14,.48) 38%,rgba(14,22,14,.62) 70%,rgba(14,22,14,.92) 100%)}
+.goy .hc{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:128px 0 44px}
+.goy .pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:99px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px);font-size:13px;font-weight:500;letter-spacing:.02em}
+.goy .pill i{width:8px;height:8px;border-radius:50%;background:var(--leaf);box-shadow:0 0 0 4px rgba(var(--leaf-rgb),.28)}
+.goy .hero h1{margin-top:24px;font-size:clamp(42px,8.6vw,104px);line-height:1;max-width:15ch}
+.goy .hero h1 em{color:var(--leaf)}
+.goy .hero .lede{margin:22px auto 0;max-width:52ch;font-size:clamp(16.5px,1.6vw,19.5px);color:rgba(255,255,255,.86)}
+.goy .hero .ctas{justify-content:center}
+.goy .hero .btn--ghost{color:#fff;border-color:rgba(255,255,255,.5)}
+.goy .vpause{position:absolute;right:18px;bottom:18px;z-index:3;display:grid!important;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.35);color:#fff;border:1px solid rgba(255,255,255,.25)}.goy .vpause svg{width:16px;height:16px}
+.goy .vpause .pl{display:none}.goy .vpause[aria-pressed="true"] .pl{display:block}.goy .vpause[aria-pressed="true"] .pa{display:none}
+.goy .hstrip{display:grid;grid-template-columns:1fr 1fr;gap:1px;border-radius:var(--r);overflow:hidden;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.16);margin-bottom:34px}
+@media(min-width:900px){.goy .hstrip{grid-template-columns:repeat(4,1fr);margin-bottom:46px}}
+.goy .hstrip>div{display:grid;grid-template-columns:auto 1fr;gap:0 12px;align-items:center;padding:16px;background:rgba(18,28,18,.62);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);text-align:left;min-width:0}
+.goy .hstrip svg{grid-row:span 2;width:24px;height:24px;color:var(--leaf)}.goy .hstrip b{font-size:14.5px;font-weight:600}.goy .hstrip span{font-size:12.5px;color:rgba(255,255,255,.7)}
+@media(max-width:420px){.goy .hstrip>div{padding:13px 12px;gap:0 9px}.goy .hstrip b{font-size:13.5px}}
+
+/* ticker */
+.goy .tkr{background:var(--acc);color:#fff;overflow:hidden;padding:20px 0}
+.goy .tk{display:flex;width:max-content;animation:goy-tk 40s linear infinite}.goy .tkr:hover .tk{animation-play-state:paused}
+.goy .tkt{display:flex;align-items:center;gap:26px;padding-right:26px;white-space:nowrap}
+.goy .tkt span{font-family:var(--disp);font-style:italic;font-size:clamp(21px,2.3vw,28px)}
+.goy .tkt svg{width:15px;height:15px;color:var(--leaf)}
+@keyframes goy-tk{to{transform:translateX(-50%)}}
+
+/* split */
+.goy .split{display:grid;gap:44px;align-items:center}@media(min-width:1000px){.goy .split{grid-template-columns:1fr 1fr;gap:72px}}
+.goy .why{display:grid;gap:16px;margin-top:28px}.goy .why li{display:flex;gap:14px;align-items:flex-start;font-size:16px}.goy .why li span:last-child{padding-top:1px}
+
+/* VSL */
+.goy .vthumb{position:relative;display:block;width:100%;aspect-ratio:16/10;border-radius:var(--r);overflow:hidden;isolation:isolate;box-shadow:0 40px 80px -36px rgba(0,0,0,.75),0 0 0 1.5px rgba(255,255,255,.12);text-align:left;color:#fff}
+.goy .vthumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}.goy .vthumb:hover img{transform:scale(1.05)}
+.goy .vshade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.42),rgba(0,0,0,.05) 35%,rgba(0,0,0,.2) 58%,rgba(0,0,0,.85)),radial-gradient(55% 55% at 50% 50%,rgba(var(--acc-rgb),.25),transparent 70%)}
+.goy .vtop{position:absolute;left:16px;right:16px;top:14px;display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600}
+.goy .vtop .mark{width:30px;height:30px}.goy .vtop .mark svg{width:16px;height:16px}
+.goy .vdur{margin-left:auto;padding:4px 10px;border-radius:99px;background:rgba(0,0,0,.5);font-size:12px}
+.goy .vplay{position:absolute;left:50%;top:50%;display:grid!important;place-items:center;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:var(--leaf);color:var(--dark);box-shadow:0 18px 40px -10px rgba(0,0,0,.6);transition:transform .4s var(--ease)}
+.goy .vplay svg{width:32px;height:32px;margin-left:6px}.goy .vthumb:hover .vplay{transform:scale(1.08)}
+.goy .vplay i{position:absolute;inset:-12px;border-radius:50%;border:2px solid rgba(var(--leaf-rgb),.7);animation:goy-ring 2.2s ease-out infinite}
+@keyframes goy-ring{from{transform:scale(.8);opacity:1}to{transform:scale(1.35);opacity:0}}
+.goy .vcap{position:absolute;left:20px;right:20px;bottom:22px;display:grid;gap:4px}
+.goy .vcap small{font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--leaf)}
+.goy .vcap b{font-family:var(--disp);font-weight:500;font-size:clamp(20px,2.4vw,28px);line-height:1.1}
+@media(max-width:559px){.goy .vplay{width:64px;height:64px;margin:-32px 0 0 -32px}.goy .vplay svg{width:24px;height:24px}.goy .vcap b{font-size:18px}.goy .vtop span:not(.vdur):not(.mark){display:none}}
+.goy .vmod{position:fixed;inset:0;z-index:95;display:grid;place-items:center;padding:18px;background:rgba(0,0,0,.84);backdrop-filter:blur(6px)}.goy .vmod[hidden]{display:none}
+.goy .vbox{position:relative;width:min(960px,100%);aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000}
+.goy .vin,.goy .vin iframe,.goy .vin video{width:100%;height:100%;border:0}
+.goy .vnote{height:100%;display:grid;place-content:center;justify-items:center;gap:12px;padding:24px;text-align:center;color:#fff;background:radial-gradient(60% 60% at 50% 40%,rgba(var(--acc-rgb),.55),transparent 70%),#0d140d}
+.goy .vnote b{font-family:var(--disp);font-weight:500;font-size:clamp(22px,3vw,34px)}.goy .vnote p{max-width:46ch;color:rgba(255,255,255,.8);font-size:15px}
+.goy .vx{position:absolute;right:12px;top:12px;z-index:2;display:grid!important;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.16);color:#fff}.goy .vx svg{width:18px;height:18px}
+
+/* story */
+.goy .pic{position:relative}
+.goy .pic .p1{width:100%;aspect-ratio:4/4.4;object-fit:cover;border-radius:var(--r);box-shadow:var(--shadow)}
+.goy .pic .p2{position:absolute;right:-10px;bottom:-26px;width:44%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;border:6px solid var(--bg);box-shadow:var(--shadow)}
+.goy .badge{position:absolute;left:16px;top:16px;padding:12px 16px;border-radius:14px;background:var(--acc);color:#fff;box-shadow:0 20px 40px -18px rgba(0,0,0,.5)}
+.goy .badge b{display:block;font-family:var(--disp);font-size:30px;line-height:1}.goy .badge span{font-size:12.5px;font-weight:500}
+@media(max-width:559px){.goy .pic .p2{right:8px;bottom:-18px;width:40%}}
+.goy .story p+p{margin-top:14px}.goy .story>p{color:var(--muted);font-size:17px;margin-top:18px}
+
+/* classes */
+.goy .sg{display:grid;gap:18px}@media(min-width:640px){.goy .sg{grid-template-columns:1fr 1fr}}@media(min-width:1024px){.goy .sg{grid-template-columns:repeat(3,1fr);gap:22px}}
+.goy .cl{display:flex;flex-direction:column;overflow:hidden}
+.goy .cl figure{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--bg2)}
+.goy .cl figure img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}.goy .cl:hover figure img{transform:scale(1.05)}
+.goy .cl .tag{position:absolute;left:14px;top:14px;padding:5px 11px;border-radius:99px;background:var(--leaf);color:var(--dark);font-size:12px;font-weight:700;letter-spacing:.04em}
+.goy .cl .bd{display:flex;flex-direction:column;flex:1;padding:22px 22px 24px}
+.goy .cl h3{font-size:23px}.goy .cl p{margin-top:8px;color:var(--muted);font-size:15.5px}
+.goy .cl .meta{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}.goy .cl .meta b{color:var(--acc);font-weight:600}
+.goy .cl .more{margin-top:auto;padding-top:16px;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14.5px;color:var(--acc)}.goy .cl .more svg{width:16px;height:16px;transition:transform .3s}.goy .cl:hover .more svg{transform:translateX(4px)}
+.goy .note{margin-top:22px;text-align:center;font-size:13.5px;color:var(--muted)}
+
+/* schedule */
+.goy .sch{display:grid;gap:12px}
+.goy .srow{display:grid;grid-template-columns:72px 1fr;gap:4px 16px;align-items:center;padding:16px 18px}
+.goy .srow .d{grid-row:span 3;display:grid!important;place-items:center;width:60px;height:60px;border-radius:16px;background:rgba(var(--acc-rgb),.1);color:var(--acc);font-family:var(--disp);font-size:19px;font-weight:600}
+.goy .srow .t{font-size:13.5px;font-weight:600;color:var(--acc)}.goy .srow .c{font-family:var(--disp);font-size:20px;line-height:1.2}.goy .srow .m{font-size:14px;color:var(--muted)}
+.goy .srow .p{grid-column:2;font-size:14px;color:var(--ink)}
+@media(min-width:900px){.goy .srow{grid-template-columns:70px 160px 1.4fr 1fr 1.2fr;gap:16px}.goy .srow .d{grid-row:auto}.goy .srow .p{grid-column:auto;text-align:right}.goy .srow .t{font-size:15px}}
+.goy .schnote{margin-top:22px;display:flex;gap:12px;align-items:flex-start;padding:16px 18px;border-radius:16px;background:rgba(var(--acc-rgb),.08);font-size:14.5px;color:var(--muted)}
+
+/* gallery */
+.goy .gal{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(min-width:900px){.goy .gal{grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:260px 260px;gap:16px}.goy .gal .g0{grid-row:span 2}.goy .gal .g3{grid-column:2/4}}
+.goy .gal figure{position:relative;overflow:hidden;border-radius:var(--r);aspect-ratio:1/1;background:var(--dark2)}@media(min-width:900px){.goy .gal figure{aspect-ratio:auto}}
+.goy .gal img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}.goy .gal figure:hover img{transform:scale(1.06)}
+.goy .gal figcaption{position:absolute;left:10px;bottom:10px;right:10px;padding:6px 11px;border-radius:99px;background:rgba(0,0,0,.5);backdrop-filter:blur(6px);color:#fff;font-size:12.5px;width:max-content;max-width:calc(100% - 20px)}
+
+/* teachers */
+.goy .tg{display:grid;gap:12px;grid-template-columns:1fr}@media(min-width:560px){.goy .tg{grid-template-columns:1fr 1fr}}@media(min-width:1000px){.goy .tg{grid-template-columns:repeat(4,1fr)}}
+.goy .tc{display:flex;align-items:center;gap:14px;padding:16px}
+.goy .av{display:grid!important;place-items:center;flex:none;width:52px;height:52px;border-radius:50%;background:linear-gradient(140deg,var(--acc),#7e9b55);color:#fff;font-family:var(--disp);font-size:19px}
+.goy .tc b{display:block;font-size:16px;font-weight:600;line-height:1.25}.goy .tc small{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+.goy .tc.lead-t{grid-column:1/-1;padding:22px}.goy .tc.lead-t .av{width:64px;height:64px;font-size:23px}
+@media(min-width:1000px){.goy .tc.lead-t{grid-column:span 2}}
+
+/* steps */
+.goy .steps{display:grid;gap:16px;counter-reset:s}@media(min-width:900px){.goy .steps{grid-template-columns:repeat(3,1fr);gap:20px}}
+.goy .st{padding:28px 24px}.goy .st .n{display:grid!important;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--leaf);color:var(--dark);font-family:var(--disp);font-size:20px;font-weight:600}
+.goy .st h3{margin-top:18px;font-size:22px}.goy .st p{margin-top:8px;color:rgba(243,239,228,.75);font-size:15.5px}
+.goy .dk .card{background:var(--dark2);border-color:rgba(243,239,228,.1);box-shadow:0 30px 60px -34px rgba(0,0,0,.7)}
+
+/* booking calendar (GHL format) */
+.goy .gcal{--g-b:#E4E7EC;--g-t:#101828;--g-m:#667085;display:grid;grid-template-columns:minmax(0,1fr);background:#fff;color:var(--g-t);border:1px solid var(--g-b);border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06),0 30px 60px -28px rgba(16,24,40,.45);overflow:hidden;font-family:var(--body);text-align:left}
+.goy .gcal [hidden]{display:none!important}
+@media(min-width:960px){.goy .gcal{grid-template-columns:300px minmax(0,1fr)}}
+.goy .gInfo{padding:24px;border-bottom:1px solid var(--g-b)}@media(min-width:960px){.goy .gInfo{border-bottom:0;border-right:1px solid var(--g-b);padding:30px 26px}}
+.goy .gInfo .mark{width:50px;height:50px}.goy .gBiz{margin-top:14px;font-size:14px;font-weight:600;color:var(--g-m)}
+.goy .gInfo h3{margin-top:4px;font-family:var(--body);font-size:21px;font-weight:700;color:var(--g-t);line-height:1.25;letter-spacing:0}
+.goy .gInfo ul{display:grid;gap:11px;margin-top:16px}.goy .gInfo li{display:flex;align-items:center;gap:10px;font-size:14.5px;font-weight:500;color:var(--g-m)}.goy .gInfo li svg{width:18px;height:18px}
+.goy .gDesc{margin-top:16px;font-size:14px;line-height:1.6;color:var(--g-m)}
+.goy .gMain{display:grid;grid-template-columns:minmax(0,1fr);padding:22px}@media(min-width:720px){.goy .gMain[data-bs1]{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:26px;padding:30px}}
+.goy .gT{font-size:18px;font-weight:700}
+.goy .gMon{display:flex;align-items:center;justify-content:center;gap:16px;margin:16px 0 10px}.goy .gMon b{min-width:150px;text-align:center;font-size:15.5px;font-weight:600}
+.goy .gMon button{display:grid!important;place-items:center;width:34px;height:34px;border-radius:50%;color:var(--acc);background:rgba(var(--acc-rgb),.1)}.goy .gMon button svg{width:18px;height:18px}.goy .gMon [data-bp] svg{transform:rotate(180deg)}.goy .gMon button:disabled{opacity:.35;cursor:default}
+.goy .gWk,.goy .gDays{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));text-align:center;row-gap:6px}
+.goy .gWk span{font-size:11.5px;font-weight:600;color:var(--g-m);text-transform:uppercase;padding:6px 0}
+.goy .gDays button{justify-self:center;width:40px;height:40px;max-width:100%;border-radius:50%;font-size:14.5px;font-weight:500;color:#98A2B3}
+.goy .gDays button.opn{color:var(--acc);font-weight:700;background:rgba(var(--acc-rgb),.09)}.goy .gDays button.opn:hover{background:rgba(var(--acc-rgb),.18)}
+.goy .gDays button.on{background:var(--acc);color:#fff}
+.goy .gSlots{margin-top:20px;padding-top:18px;border-top:1px solid var(--g-b)}@media(min-width:720px){.goy .gSlots{margin-top:0;padding-top:0;border-top:0}}
+.goy .gDate{font-size:15.5px;font-weight:600}.goy .gTz{display:flex;align-items:center;gap:6px;margin-top:4px;font-size:13px;color:var(--g-m)}.goy .gTz svg{width:15px;height:15px}
+.goy .gList{display:grid;gap:10px;margin-top:14px;max-height:340px;overflow-y:auto;padding-right:4px}
+.goy .gHint{font-size:14px;color:var(--g-m)}
+.goy .gSlot{display:grid;grid-template-columns:1fr 0fr;transition:grid-template-columns .3s,gap .3s}
+.goy .gSlot button{min-height:52px;padding:6px 10px;border-radius:8px;font-size:14px;font-weight:600;overflow:hidden;line-height:1.25}
+.goy .gSlot>button:first-child{border:1.5px solid rgba(var(--acc-rgb),.45);color:var(--acc);background:#fff;text-align:left;padding-left:14px}
+.goy .gSlot>button:first-child small{display:block;font-weight:500;color:var(--g-m);font-size:12.5px}
+.goy .gNext{background:var(--acc);color:#fff;padding:0}
+.goy .gSlot.on{grid-template-columns:1.6fr 1fr;gap:8px}.goy .gSlot.on>button:first-child{background:#344054;border-color:#344054;color:#fff}.goy .gSlot.on>button:first-child small{color:rgba(255,255,255,.75)}
+.goy .gForm>div,.goy .gDone>div{display:grid;gap:14px;max-width:560px}
+@media(min-width:720px){.goy .gForm,.goy .gDone{padding:30px}}
+.goy .gBack{display:inline-flex;align-items:center;gap:4px;justify-self:start;font-size:14px;font-weight:600;color:var(--acc)}.goy .gBack svg{width:16px;height:16px;transform:rotate(180deg)}
+.goy .gPick{margin-top:-6px;font-size:14px;font-weight:600;color:var(--g-m)}
+.goy .gRow{display:grid;gap:14px}@media(min-width:560px){.goy .gRow{grid-template-columns:1fr 1fr}}
+.goy .gForm label{display:grid;gap:6px;font-size:14px;font-weight:500;color:#344054}
+.goy .gForm input,.goy .gForm select,.goy .gForm textarea{width:100%;min-height:44px;padding:9px 12px;border-radius:8px;border:1px solid #D0D5DD;background:#fff;color:var(--g-t);font-size:16px;appearance:none;-webkit-appearance:none}
+.goy .gForm textarea{min-height:80px;resize:vertical}
+.goy .gForm input:focus,.goy .gForm select:focus,.goy .gForm textarea:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 4px rgba(var(--acc-rgb),.16)}
+.goy .gForm .bad{border-color:#F04438!important}
+.goy .gErr{font-size:13px;color:#D92D20}
+.goy .gCons{font-size:12.5px;color:var(--g-m)}
+.goy .gBtn{justify-self:start;height:46px;padding:0 24px;border-radius:8px;background:var(--acc);color:#fff;font-size:15px;font-weight:700}@media(max-width:559px){.goy .gBtn{justify-self:stretch}}
+.goy .gDone>div{justify-items:center;text-align:center;margin:0 auto;padding:10px 0}
+.goy .gCheck{display:grid!important;place-items:center;width:60px;height:60px;border-radius:50%;background:#ECFDF3;color:#12B76A}.goy .gCheck svg{width:30px;height:30px}
+.goy .gSum{display:grid;gap:8px;width:100%;max-width:440px;padding:14px 16px;border:1px solid var(--g-b);border-radius:10px;text-align:left;font-size:14.5px;color:#344054}
+.goy .gDemo{font-size:13px;color:var(--g-m);max-width:46ch}
+.goy .bkNote{margin-top:16px;text-align:center;font-size:13px;color:rgba(243,239,228,.65)}
+
+/* visit */
+.goy .arw{display:grid;gap:22px}@media(min-width:960px){.goy .arw{grid-template-columns:.95fr 1.25fr;align-items:stretch}}
+.goy .arC{padding:30px 26px;display:flex;flex-direction:column}.goy .arC h3{font-size:28px}
+.goy .adl{display:grid;gap:14px;margin-top:18px}.goy .adl li{display:flex;gap:12px;align-items:flex-start;font-size:16px}.goy .adl svg{width:20px;height:20px;margin-top:3px;color:var(--acc)}.goy .adl a{font-weight:600}
+.goy .arC .ctas{margin-top:auto;padding-top:24px}.goy .arC .btn--ghost{color:var(--ink);border-color:var(--line2)}
+.goy .mapc{position:relative;min-height:360px;border-radius:var(--r);overflow:hidden;border:1.5px solid var(--line2);box-shadow:var(--shadow);background:var(--bg2)}
+@media(min-width:960px){.goy .mapc{min-height:460px}}
+.goy .mapc iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* final */
+.goy .final{position:relative;isolation:isolate;overflow:hidden;text-align:center;color:#fff}
+.goy .final img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.goy .final::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,22,14,.78),rgba(14,22,14,.86))}
+.goy .final .h2{max-width:16ch;margin-inline:auto}.goy .final .lead{color:rgba(255,255,255,.82);margin-inline:auto}
+.goy .final .ctas{justify-content:center}.goy .final .btn--ghost{color:#fff;border-color:rgba(255,255,255,.5)}
+
+/* footer */
+.goy .ft{background:var(--dark);color:var(--on-dark);padding-top:70px}
+.goy .mq{overflow:hidden;padding-bottom:40px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.goy .mqt{display:flex;width:max-content;animation:goy-tk 36s linear infinite}
+.goy .mqt span{display:flex;align-items:center;gap:.4em;padding-right:.4em;font-family:var(--disp);font-weight:500;font-size:clamp(56px,12vw,170px);line-height:1;white-space:nowrap;letter-spacing:-.02em}
+.goy .mqt i{font-style:italic;font-weight:400;color:var(--leaf)}
+.goy .mqt svg{width:.42em;height:.42em;color:var(--leaf)}
+.goy .fg{display:grid;gap:32px;padding-block:40px;border-top:1px solid rgba(243,239,228,.12)}@media(min-width:900px){.goy .fg{grid-template-columns:1.4fr 1fr 1fr}}
+.goy .fg p{margin-top:14px;max-width:36ch;color:rgba(243,239,228,.7);font-size:15px}
+.goy .fg h4{font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px;color:var(--leaf)}
+.goy .fg>div>a:not(.logo),.goy .fg>div>span{display:flex;align-items:center;gap:9px;margin-bottom:10px;color:rgba(243,239,228,.78);font-size:15px}.goy .fg>div>a:not(.logo):hover{color:#fff}
+.goy .fg svg{width:16px;height:16px;color:var(--leaf)}
+.goy .fb{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-block:22px 110px;border-top:1px solid rgba(243,239,228,.12);font-size:13px;color:rgba(243,239,228,.6)}
+@media(min-width:900px){.goy .fb{padding-bottom:26px}}.goy .fb a{color:var(--leaf);font-weight:600}
+
+/* mobile action bar */
+.goy .mbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:grid;grid-template-columns:1fr 1.4fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(247,243,234,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .45s var(--ease)}
+.goy .mbar .btn{min-height:50px}.goy .mbar .btn--ghost{color:var(--ink);border-color:var(--line2)}
+.goy.past .mbar{transform:none}.goy.at-book .mbar{transform:translateY(110%)}
+@media(min-width:900px){.goy .mbar{display:none}}
+
+/* chat (text only) */
+.goy .chatb{position:fixed;right:16px;bottom:16px;z-index:72;display:flex;align-items:center;gap:12px;padding:6px 20px 6px 6px;border-radius:99px;background:var(--surf);color:var(--ink);border:1.5px solid var(--line2);box-shadow:0 2px 6px rgba(0,0,0,.08),0 22px 44px -16px rgba(0,0,0,.5);text-align:left;opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .4s,transform .45s var(--ease)}
+.goy.past .chatb{opacity:1;transform:none;pointer-events:auto}
+.goy .chatb:hover{transform:translateY(-3px)}
+.goy .cav{position:relative;flex:none;display:grid!important;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--acc);color:#fff}.goy .cav svg{width:22px;height:22px}
+.goy .cav i{position:absolute;right:0;bottom:1px;width:12px;height:12px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 2.5px var(--surf)}
+.goy .ctx{display:grid;line-height:1.2}.goy .ctx b{font-size:15px;font-weight:700}.goy .ctx small{margin-top:3px;font-size:12.5px;color:var(--muted)}
+@media(max-width:899px){.goy .chatb{bottom:84px;padding-right:16px;gap:10px}.goy .ctx small{display:none}.goy .cav{width:40px;height:40px}}
+.goy .chat{position:fixed;right:16px;bottom:16px;z-index:80;display:flex;flex-direction:column;width:min(390px,calc(100vw - 32px));height:min(580px,calc(100svh - 32px));border-radius:22px;overflow:hidden;background:var(--surf);border:1.5px solid var(--line2);box-shadow:0 30px 80px -20px rgba(0,0,0,.6);opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .3s,transform .4s var(--ease),visibility 0s .3s}
+.goy.chat-on .chat{opacity:1;visibility:visible;transform:none;transition:opacity .3s,transform .4s var(--ease)}.goy.chat-on .chatb{opacity:0;pointer-events:none}
+@media(max-width:899px){.goy .chat{left:0;right:0;bottom:0;width:100%;height:58svh;border-radius:22px 22px 0 0;border-bottom:0}.goy.chat-on .mbar{transform:translateY(110%)}}
+.goy .ch{display:flex;align-items:center;gap:12px;padding:14px;background:var(--acc);color:#fff}
+.goy .ch .cav{background:rgba(255,255,255,.16)}.goy .ch .cav i{box-shadow:0 0 0 2.5px var(--acc)}
+.goy .ch b{display:block;font-size:15px}.goy .ch small{display:flex;align-items:center;gap:6px;font-size:12.5px;opacity:.85}
+.goy .ch button{margin-left:auto;display:grid!important;place-items:center;width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,.16);color:inherit}.goy .ch button svg{width:16px;height:16px}
+.goy .cl2{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding:16px;overscroll-behavior:contain}
+.goy .msg{max-width:88%;padding:10px 13px;border-radius:16px;font-size:14.5px;line-height:1.5;animation:goy-in .35s var(--ease)}
+@keyframes goy-in{from{opacity:0;transform:translateY(6px)}}
+.goy .msg.b{align-self:flex-start;background:rgba(var(--ink-rgb),.06);border-bottom-left-radius:5px}.goy .msg.u{align-self:flex-end;background:var(--acc);color:#fff;border-bottom-right-radius:5px}
+.goy .msg.b a:not(.ca){color:var(--acc);font-weight:600;text-decoration:underline}
+.goy .ma{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.goy .ca{display:inline-flex;align-items:center;padding:7px 13px;border-radius:99px;font-weight:600;font-size:13px;background:var(--acc);color:#fff}.goy .ca.o{background:transparent;color:var(--acc);border:1.5px solid rgba(var(--acc-rgb),.45)}
+.goy .msg.typ{display:flex;gap:4px;padding:13px 14px}.goy .msg.typ i{width:7px;height:7px;border-radius:50%;background:rgba(var(--ink-rgb),.4);animation:goy-dot 1s infinite}.goy .msg.typ i:nth-child(2){animation-delay:.15s}.goy .msg.typ i:nth-child(3){animation-delay:.3s}
+@keyframes goy-dot{50%{transform:translateY(-4px);opacity:.5}}
+.goy .cq{display:flex;gap:8px;padding:10px 14px;border-top:1px solid var(--line);overflow-x:auto;scrollbar-width:none}.goy .cq::-webkit-scrollbar{display:none}
+.goy .cq button{flex:none;padding:8px 12px;border-radius:99px;border:1px solid rgba(var(--acc-rgb),.45);font-size:13px;font-weight:500;background:rgba(var(--acc-rgb),.07);white-space:nowrap}
+.goy .ci{display:flex;gap:8px;padding:0 14px calc(14px + env(safe-area-inset-bottom))}.goy .ci input{flex:1;min-width:0;height:46px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line2);background:var(--bg);font-size:16px}
+.goy .ci input:focus{outline:none;border-color:var(--acc)}
+.goy .ci button{flex:none;display:grid!important;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--acc);color:#fff}.goy .ci button svg{width:20px;height:20px}
+.goy .flash{animation:goy-flash 1.6s var(--ease)}
+@keyframes goy-flash{0%{box-shadow:0 0 0 0 rgba(var(--leaf-rgb),.0)}30%{box-shadow:0 0 0 6px rgba(var(--leaf-rgb),.55)}100%{box-shadow:0 0 0 0 rgba(var(--leaf-rgb),0)}}
+
+/* reveal (only once JS is running) */
+.goy.js .rv{opacity:0;transform:translate3d(0,34px,0);transition:opacity 1.1s var(--ease),transform 1.2s var(--ease);transition-delay:calc(var(--i,0)*110ms)}
+.goy.js .rv.in{opacity:1;transform:none}
+.goy.js .rv.fade{transform:none}
+.goy.js .rv.zoom{transform:scale(.96)}
+@media(prefers-reduced-motion:reduce){
+  .goy.js .rv{opacity:1;transform:none;transition:none}
+  .goy .tk,.goy .mqt{animation:none}.goy .hbg{animation:none;transform:none}
+  .goy .uls path{stroke-dashoffset:0;transition:none}.goy .hl{background-size:100% 100%;transition:none}
+  .goy .vplay i{animation:none}.goy .mqt{justify-content:center;width:auto}.goy .mqt span:nth-child(n+2){display:none}
+}
+</style>
+</head>
+<body>
+<!-- =========================================================
+     GARDEN OF YOGA, La Grange IL · WEBSITE CONCEPT by Radiance Techy (Kenny), 11 Dec 2026
+     Facts from gardenofyoga.net (checked 11 Dec 2026). Studio photos are the studio's own; class photos are stock examples.
+     Chat is text only (Kenny's direction 2026-12-11). Calendar is a concept: nothing is booked.
+     ========================================================= -->
+<div class="goy" data-dm="goy" id="goy-top">
+
+<div class="cbar"><span><b>Website concept</b> made for Garden of Yoga by Kenny at Radiance Techy. Not the studio's official site.</span></div>
+
+<header class="hd"><div class="w hdr">
+  <a class="logo" href="#goy-top" aria-label="Garden of Yoga home"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c2 2.4 3 5 3 7.6S13.9 16.9 12 19c-1.9-2.1-3-4.8-3-7.4S10 6.4 12 4z"/><path d="M12 19c-3.4-.2-6.6-2-8-5.6 2.6-.6 5 .1 6.6 1.6"/><path d="M12 19c3.4-.2 6.6-2 8-5.6-2.6-.6-5 .1-6.6 1.6"/></svg></span><span class="lt"><b>Garden of Yoga</b><small>La Grange, IL · since 1983</small></span></a>
+  <nav class="nl" aria-label="Main"><a href="#classes">Classes</a><a href="#schedule">Schedule</a><a href="#teachers">Teachers</a><a href="#visit">Visit</a></nav>
+  <div class="hr"><a class="callb" href="tel:+17089891329"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(708) 989-1329</a><a class="btn btn--acc btn--sm" href="#book">Book a class</a><button class="menub" type="button" data-mo aria-expanded="false" aria-controls="goy-menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>Menu</button></div>
+</div></header>
+
+<div class="mnu" id="goy-menu" role="dialog" aria-modal="true" aria-label="Menu"><button class="x" type="button" data-mx aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <nav aria-label="Mobile"><a href="#story">Our story</a><a href="#classes">Classes</a><a href="#schedule">Schedule</a><a href="#teachers">Teachers</a><a href="#book">Book a class</a><a href="#visit">Visit</a></nav>
+  <div class="mf"><a class="btn btn--leaf" href="#book">Book your first class</a><a class="btn btn--ghost" href="tel:+17089891329">Call or text (708) 989-1329</a></div></div>
+
+<section class="hero" id="hero">
+  <div class="hbg" style="background-image:url('https://images.pexels.com/photos/6246682/pexels-photo-6246682.jpeg?auto=compress&cs=tinysrgb&w=1400')"><video class="hv" data-sd="https://videos.pexels.com/video-files/8480625/8480625-sd_960_540_25fps.mp4" data-md="https://videos.pexels.com/video-files/8480625/8480625-hd_1280_720_25fps.mp4" data-hd="https://videos.pexels.com/video-files/8480625/8480625-hd_1920_1080_25fps.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+  <div class="hsh"></div>
+  <div class="w hc">
+    <span class="pill rv"><i></i>Iyengar yoga in La Grange since 1983</span>
+    <h1 class="rv" style="--i:1">Find your <em>steady <span class="ul">breath<svg class="uls" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 9.5C38 4.5 92 3 128 5.5c26 1.8 48 4.6 69 2.5"/></svg></span></em> in La Grange.</h1>
+    <p class="lede rv" style="--i:2">Iyengar and hatha yoga classes through the week, taught with care by Kathleen Wright and her team, two blocks from the La Grange Metra station.</p>
+    <div class="ctas rv" style="--i:3"><a class="btn btn--leaf" href="#book">Book your first class <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn--ghost" href="#schedule">See this week's classes</a></div>
+  </div>
+  <div class="w"><div class="hstrip rv fade" style="--i:4">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M5 12H2M22 12h-3"/><circle cx="12" cy="12" r="5"/></svg><b>Since 1983</b><span>Over 40 years of teaching</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><b>Certified Iyengar</b><span>Junior Intermediate level</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><b>Beginners welcome</b><span>Gentle and therapeutic classes</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-11.5A7 7 0 0 0 5 9.5C5 15 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>Downtown La Grange</b><span>Near the Metra station</span></div>
+  </div></div>
+  <button class="vpause" type="button" data-vp aria-pressed="false" aria-label="Pause background video"><svg class="pa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="pl" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></button>
+</section>
+
+<div class="tkr" aria-label="At Garden of Yoga"><div class="tk" data-tk></div></div>
+
+<section class="sec dk" id="welcome"><div class="w split">
+  <div class="rv"><span class="kick">Watch first</span><h2 class="h2">A warm <span class="ul">welcome<svg class="uls" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 9.5C38 4.5 92 3 128 5.5c26 1.8 48 4.6 69 2.5"/></svg></span> <em>from the studio.</em></h2><p class="lead">A short video from Kathleen helps a new student feel at home <span class="hl">before they ever walk in</span>: what a first class feels like, how Iyengar props help, and how to get started.</p>
+    <ul class="why"><li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>What happens in your first class</span></li><li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Why alignment and props make yoga safe for every body</span></li><li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Which class to start with</span></li></ul>
+    <div class="ctas"><a class="btn btn--leaf" href="#book">Book your first class <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+  <button class="vthumb rv zoom" style="--i:1" type="button" data-vsl="" aria-label="Play the welcome video"><img src="https://gardenofyoga.net/wp-content/uploads/2013/05/instructors-pose.jpg" alt="" loading="lazy"><span class="vshade"></span>
+    <span class="vtop"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4c2 2.4 3 5 3 7.6S13.9 16.9 12 19c-1.9-2.1-3-4.8-3-7.4S10 6.4 12 4z"/></svg></span><span>Garden of Yoga</span><span class="vdur">Watch</span></span>
+    <span class="vplay"><i></i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+    <span class="vcap"><small>Welcome</small><b>Your first class<br>at Garden of Yoga</b></span></button>
+</div>
+<div class="vmod" hidden><div class="vbox"><button type="button" class="vx" data-vx aria-label="Close video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div class="vin"></div></div></div>
+</section>
+
+<section class="sec" id="story"><div class="w split">
+  <div class="pic rv"><img class="p1" src="https://gardenofyoga.net/wp-content/uploads/2026/01/FB_IMG_1547732860867.jpg" alt="Kathleen guiding a student in a pose with a stick at Garden of Yoga" loading="lazy"><img class="p2" src="https://gardenofyoga.net/wp-content/uploads/2013/05/Urdhva-Dhanurasana-Assist-e1369428068443.jpg" alt="A supported backbend with props at Garden of Yoga" loading="lazy"><div class="badge"><b>1983</b><span>Teaching in our community</span></div></div>
+  <div class="story rv" style="--i:1"><span class="kick">Our story</span><h2 class="h2">Rooted in La Grange <em>since <span class="ul">1983<svg class="uls" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 9.5C38 4.5 92 3 128 5.5c26 1.8 48 4.6 69 2.5"/></svg></span>.</em></h2>
+    <p>Kathleen Wright founded Garden of Yoga in 1983. The first classes met at the Western Springs Recreation Center, and <span class="hl">some of those very first students still come to class today.</span></p>
+    <p>Today the studio is a fully equipped yoga space in La Grange, with a lecture space and a healing consultation room, and a team of teachers dedicated to yoga and the healing arts.</p>
+    <ul class="why">
+      <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Kathleen is a Certified Iyengar Yoga Teacher at the Junior Intermediate level</span></li>
+      <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>She has studied many times in Pune, India, with the Iyengar family</span></li>
+      <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Workshops, visiting senior teachers and teacher training</span></li>
+      <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Massage and Reiki sessions in the healing room</span></li>
+    </ul></div>
+</div></section>
+
+<section class="sec alt" id="classes"><div class="w">
+  <div class="head rv"><span class="kick">Classes</span><h2 class="h2">Yoga for <em>every <span class="ul">body.<svg class="uls" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 9.5C38 4.5 92 3 128 5.5c26 1.8 48 4.6 69 2.5"/></svg></span></em></h2><p class="lead">From a first beginners series to Kathleen's all-levels Iyengar class, with <span class="hl">gentle and therapeutic options</span> along the way.</p></div>
+  <div class="sg" data-classes></div>
+  <p class="note">Class photos are examples. Please contact the teacher before your first class.</p>
+</div></section>
+
+<section class="sec" id="schedule"><div class="w">
+  <div class="head rv"><span class="kick">Schedule</span><h2 class="h2">This week at <em>the <span class="ul">studio.<svg class="uls" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 9.5C38 4.5 92 3 128 5.5c26 1.8 48 4.6 69 2.5"/></svg></span></em></h2><p class="lead">Times and prices as listed on the studio's website. Series dates are on the studio calendar.</p></div>
+  <div class="sch" data-sch></div>
+  <p class="schnote rv"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v5M12 16.5v.5"/></svg></span><span>New and returning students should contact the teacher before coming to class. Pay at the start of the month by Venmo, Zelle, cash or check.</span></p>
+</div></section>
+
+<section class="sec dk" id="inside"><div class="w">
+  <div class="head rv"><span class="kick">Inside the studio</span><h2 class="h2">Real classes, <em>real <span class="ul">care.<svg class="uls" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 9.5C38 4.5 92 3 128 5.5c26 1.8 48 4.6 69 2.5"/></svg></span></em></h2><p class="lead">Hands-on guidance and simple props, so every student can work safely and <span class="hl">progress at their own pace.</span></p></div>
+  <div class="gal">
+    <figure class="g0 rv"><img src="https://gardenofyoga.net/wp-content/uploads/2026/01/FB_IMG_1547732886518.jpg" alt="A workshop at Garden of Yoga" loading="lazy"><figcaption>A workshop at the studio</figcaption></figure>
+    <figure class="g1 rv" style="--i:1"><img src="https://gardenofyoga.net/wp-content/uploads/2013/05/instructors-pose.jpg" alt="Students in triangle pose at Garden of Yoga" loading="lazy"><figcaption>Triangle pose in class</figcaption></figure>
+    <figure class="g2 rv" style="--i:2"><img src="https://gardenofyoga.net/wp-content/uploads/2013/05/IMG_5255-2.jpg" alt="The Garden of Yoga sign with a water lily" loading="lazy"><figcaption>Our sign</figcaption></figure>
+    <figure class="g3 rv" style="--i:3"><img src="https://images.pexels.com/photos/3822534/pexels-photo-3822534.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A student resting in a supported pose" loading="lazy"><figcaption>Example photo</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec" id="teachers"><div class="w">
+  <div class="head rv"><span class="kick">Teachers</span><h2 class="h2">Meet the <em><span class="ul">teachers.<svg class="uls" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 9.5C38 4.5 92 3 128 5.5c26 1.8 48 4.6 69 2.5"/></svg></span></em></h2><p class="lead">A team of dedicated practitioners of yoga and the healing arts.</p></div>
+  <div class="tg" data-tg></div>
+</div></section>
+
+<section class="sec dk" id="first"><div class="w">
+  <div class="head rv"><span class="kick">New here?</span><h2 class="h2">Before your <em>first <span class="ul">class.<svg class="uls" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 9.5C38 4.5 92 3 128 5.5c26 1.8 48 4.6 69 2.5"/></svg></span></em></h2><p class="lead">A few simple things make your first visit <span class="hl">easy and calm.</span></p></div>
+  <ol class="steps">
+    <li class="card st rv"><span class="n">1</span><h3>Contact the teacher</h3><p>New and returning students check in with the teacher first. Call or text Kathleen on (708) 989-1329, or book below.</p></li>
+    <li class="card st rv" style="--i:1"><span class="n">2</span><h3>Come ready</h3><p>Skip food for at least an hour before class, wear comfortable clothes and be ready for bare feet. Please skip scented products.</p></li>
+    <li class="card st rv" style="--i:2"><span class="n">3</span><h3>Arrive 10 minutes early</h3><p>Check in and set up. The studio is on the 2nd floor, with entry from Brewster Avenue or the well-lit parking lot behind.</p></li>
+  </ol>
+</div></section>
+
+<section class="sec alt" id="book" style="background:var(--dark2);color:var(--on-dark)"><div class="w dk" style="background:transparent">
+  <div class="head rv"><span class="kick">Book online</span><h2 class="h2"><span class="ul">Pick<svg class="uls" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 9.5C38 4.5 92 3 128 5.5c26 1.8 48 4.6 69 2.5"/></svg></span> a class <em>that suits you.</em></h2><p class="lead">Choose a day, pick a class and send your details. <span class="hl">No phone tag, no waiting.</span></p></div>
+  <div class="gcal rv" data-bk>
+    <div class="gInfo"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c2 2.4 3 5 3 7.6S13.9 16.9 12 19c-1.9-2.1-3-4.8-3-7.4S10 6.4 12 4z"/><path d="M12 19c-3.4-.2-6.6-2-8-5.6 2.6-.6 5 .1 6.6 1.6"/><path d="M12 19c3.4-.2 6.6-2 8-5.6-2.6-.6-5 .1-6.6 1.6"/></svg></span><p class="gBiz">Garden of Yoga</p><h3>Reserve your spot in class</h3>
+      <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>60 to 120 minute classes</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>America/Chicago (CT)</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-11.5A7 7 0 0 0 5 9.5C5 15 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>140 N La Grange Rd, Suite 17</li></ul>
+      <p class="gDesc">Pick a day to see that day's classes. The teacher confirms your spot by text or email.</p></div>
+    <div class="gMain" data-bs1><div><p class="gT">Select Date &amp; Class</p>
+        <div class="gMon"><button type="button" data-bp aria-label="Previous month"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button><b data-bm></b><button type="button" data-bn aria-label="Next month"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></div>
+        <div class="gWk"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div><div class="gDays" data-bd></div></div>
+      <div class="gSlots"><p class="gDate" data-bdl>Select a date</p><p class="gTz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Central Time</p><div class="gList" data-bt><p class="gHint">Choose a day to see its classes.</p></div></div></div>
+    <div class="gMain gForm" data-bs2 hidden><div><button type="button" class="gBack" data-bback><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>Back</button><p class="gT">Enter Details</p><p class="gPick" data-bpick></p>
+        <div class="gRow"><label>First Name *<input data-f="first" autocomplete="given-name"></label><label>Last Name *<input data-f="last" autocomplete="family-name"></label></div>
+        <div class="gRow"><label>Phone *<input data-f="phone" type="tel" autocomplete="tel"></label><label>Email *<input data-f="email" type="email" autocomplete="email"></label></div>
+        <label>Is this your first class with us?<select data-f="first_time"><option>Yes, I'm new</option><option>I've been before</option></select></label>
+        <label>Anything the teacher should know?<textarea rows="3" data-f="notes" placeholder="Injuries, health notes or questions"></textarea></label>
+        <p class="gErr" data-berr hidden>Please fill in your name, a phone number and a valid email.</p>
+        <p class="gCons">By booking you agree to receive class reminders by text and email.</p>
+        <button type="button" class="gBtn" data-bgo>Reserve my spot</button></div></div>
+    <div class="gMain gDone" data-bok hidden><div><span class="gCheck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><p class="gT">You're on the list</p>
+        <p class="gSum" data-bsum></p>
+        <p class="gDemo">This is a website concept, so nothing was booked. On the live site this goes straight into the studio's calendar, with text and email reminders sent automatically.</p>
+        <a class="btn btn--acc btn--sm" href="tel:+17089891329">Call or text Kathleen</a></div></div>
+  </div>
+  <p class="bkNote">Concept booking calendar. Classes shown follow the studio's listed weekly schedule.</p>
+</div></section>
+
+<section class="sec" id="visit"><div class="w">
+  <div class="head rv"><span class="kick">Visit</span><h2 class="h2">Come <em><span class="ul">find<svg class="uls" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 9.5C38 4.5 92 3 128 5.5c26 1.8 48 4.6 69 2.5"/></svg></span> us.</em></h2><p class="lead">On the 2nd floor, in the heart of La Grange.</p></div>
+  <div class="arw">
+    <div class="card arC rv"><h3>Garden of Yoga</h3>
+      <ul class="adl">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-11.5A7 7 0 0 0 5 9.5C5 15 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>140 North La Grange Road, Suite 17 (2nd floor), La Grange, IL 60525</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M8 21l2-4M16 21l-2-4"/></svg><span>Two blocks north of the La Grange Metra station (BNSF line)</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg><span>Enter from Brewster Avenue or the well-lit parking lot behind the building</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+17089891329">(708) 989-1329</a></li>
+      </ul>
+      <div class="ctas"><a class="btn btn--acc" href="https://www.google.com/maps/dir/?api=1&destination=140+North+La+Grange+Road+La+Grange+IL+60525" target="_blank" rel="noopener">Get directions</a><a class="btn btn--ghost" href="#book">Book a class</a></div></div>
+    <div class="mapc rv" style="--i:1"><iframe src="https://maps.google.com/maps?q=140%20North%20La%20Grange%20Road%2C%20La%20Grange%2C%20IL%2060525&z=15&output=embed" title="Map of Garden of Yoga in La Grange" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  </div>
+</div></section>
+
+<section class="sec final" id="start"><img src="https://images.pexels.com/photos/6246682/pexels-photo-6246682.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="" loading="lazy"><div class="w">
+  <div class="rv"><span class="kick" style="color:var(--leaf)">Body the bow, asana the arrow</span><h2 class="h2">Your practice can start <em>this <span class="ul">week.<svg class="uls" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 9.5C38 4.5 92 3 128 5.5c26 1.8 48 4.6 69 2.5"/></svg></span></em></h2><p class="lead">Book a class online, or call or text Kathleen to find the class that fits you best.</p>
+  <div class="ctas"><a class="btn btn--leaf" href="#book">Book your first class</a><a class="btn btn--ghost" href="tel:+17089891329">Call or text (708) 989-1329</a></div></div>
+</div></section>
+
+<footer class="ft">
+  <div class="mq" aria-hidden="true"><div class="mqt"></div></div>
+  <div class="w fg">
+    <div><a class="logo" href="#goy-top"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c2 2.4 3 5 3 7.6S13.9 16.9 12 19c-1.9-2.1-3-4.8-3-7.4S10 6.4 12 4z"/><path d="M12 19c-3.4-.2-6.6-2-8-5.6 2.6-.6 5 .1 6.6 1.6"/><path d="M12 19c3.4-.2 6.6-2 8-5.6-2.6-.6-5 .1-6.6 1.6"/></svg></span><span class="lt"><b>Garden of Yoga</b><small>La Grange, IL</small></span></a><p>Iyengar and hatha yoga in La Grange, Illinois, since 1983.</p></div>
+    <div><h4>Contact</h4><a href="tel:+17089891329"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(708) 989-1329</a><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-11.5A7 7 0 0 0 5 9.5C5 15 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>140 N La Grange Rd, Suite 17</span></div>
+    <div><h4>Explore</h4><a href="#classes">Classes</a><a href="#schedule">Schedule</a><a href="#teachers">Teachers</a><a href="#book">Book a class</a><a href="#visit">Visit</a></div>
+  </div>
+  <div class="w fb"><span>&copy; <span data-y>2026</span> Garden of Yoga. Website concept, not the studio's official site.</span><span>Concept designed by <a href="https://radiancetechy.com" target="_blank" rel="noopener">Radiance Techy</a></span></div>
+</footer>
+
+<div class="mbar"><a class="btn btn--ghost" href="tel:+17089891329">Call or text</a><a class="btn btn--acc" href="#book">Book a class</a></div>
+
+<button class="chatb" type="button" data-co aria-label="Open chat: have a question for us?"><span class="cav" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c2 2.4 3 5 3 7.6S13.9 16.9 12 19c-1.9-2.1-3-4.8-3-7.4S10 6.4 12 4z"/><path d="M12 19c-3.4-.2-6.6-2-8-5.6 2.6-.6 5 .1 6.6 1.6"/><path d="M12 19c3.4-.2 6.6-2 8-5.6-2.6-.6-5 .1-6.6 1.6"/></svg><i></i></span><span class="ctx"><b>Have a question for us?</b><small>Replies in seconds</small></span></button>
+<div class="chat" role="dialog" aria-label="Chat with Garden of Yoga"><div class="ch"><span class="cav" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c2 2.4 3 5 3 7.6S13.9 16.9 12 19c-1.9-2.1-3-4.8-3-7.4S10 6.4 12 4z"/><path d="M12 19c-3.4-.2-6.6-2-8-5.6 2.6-.6 5 .1 6.6 1.6"/><path d="M12 19c3.4-.2 6.6-2 8-5.6-2.6-.6-5 .1-6.6 1.6"/></svg><i></i></span><div><b>Garden of Yoga</b><small>Online now</small></div><button type="button" data-cx aria-label="Close chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="cl2" aria-live="polite"></div>
+  <div class="cq" data-chips></div>
+  <div class="ci"><input type="text" placeholder="Type your question..." aria-label="Type your question" enterkeyhint="send" autocomplete="off"><button type="button" data-cs aria-label="Send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></div>
+
+<script>
+(function(){
+var LEAF='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c.6 4.8 2.2 6.4 7 7-4.8.6-6.4 2.2-7 7-.6-4.8-2.2-6.4-7-7 4.8-.6 6.4-2.2 7-7z" fill="currentColor"/></svg>';
+var ARR='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+var PX=function(id,w){return 'https://images.pexels.com/photos/'+id+'/pexels-photo-'+id+'.jpeg?auto=compress&cs=tinysrgb&w='+(w||900);};
+var TEL='tel:+17089891329';
+var TICKER=['Since 1983','Iyengar yoga','Beginners series','Yoga with Scoliosis','Gentle yoga','Massage and Reiki','Near La Grange Metra'];
+var CLASSES=[
+ {t:'Beginners Iyengar Yoga',x:'Start from scratch or refresh your practice: alignment, standing, seated and relaxing poses.',p:'15641820',a:'A student practising on a mat',tag:'Start here',m:'Tuesdays 5:45 pm · Kristen Kepnick'},
+ {t:'Iyengar Yoga with Kathleen',x:'Traditional hatha yoga in the method of BKS Iyengar, taught with Kathleen\'s experienced eye.',p:'13849030',a:'A student using a chair for an inversion',m:'Thursdays 10 am · Saturdays 10:30 am, all levels'},
+ {t:'Hatha and Gentle Vinyasa',x:'Meditation, breathwork and gentle warm ups that flow into vinyasa and end in deep relaxation.',p:'8436610',a:'A group class in a bright studio',m:'Tuesdays 7 pm · Jordan Burkhardt'},
+ {t:'Explore Yoga with Gentleness',x:'A gentle 4-week series for anyone who wants to move with ease and care.',p:'7500664',a:'Two older students stretching',tag:'4-week series',m:'Wednesdays 9:45 am · Donna Prenta'},
+ {t:'Yoga with Scoliosis',x:'A focused 4-week series using Iyengar alignment and props to support the spine.',p:'3822534',a:'A student in a supported pose',tag:'4-week series',m:'Thursdays 6:15 pm · Teresa Heit-Murray'},
+ {t:'Beginning and Continuing',x:'Traditional hatha with Iyengar alignment, with options for every student.',p:'6648542',a:'Students sitting together',m:'Fridays 9 am · Connie Zdenek'}];
+/* Schedule as listed on gardenofyoga.net (checked 11 Dec 2026). day: 0=Sun..6=Sat */
+var SCH=[
+ [2,'Tue','5:45 to 6:45 pm','5:45 pm','Beginners Iyengar Yoga','Kristen Kepnick','$120 for 8 weeks or $18 drop-in'],
+ [2,'Tue','7 to 8 pm','7:00 pm','Hatha Yoga / Gentle Vinyasa Flow','Jordan Burkhardt','$60 for 4 classes or $18 a class'],
+ [3,'Wed','9:45 to 10:45 am','9:45 am','Explore Yoga with Gentleness (4 weeks)','Donna Prenta','$100 for the series or $28 drop-in'],
+ [3,'Wed','7 to 8:30 pm','7:00 pm','Level 1 Iyengar Yoga','Kristen Kepnick','$65 for 4 classes, $20 a class, $14 on Zoom'],
+ [4,'Thu','10 am to 12 pm','10:00 am','Iyengar Yoga','Kathleen Wright','$80 for 4 classes or $27 a class'],
+ [4,'Thu','6:15 to 7:30 pm','6:15 pm','Yoga with Scoliosis (4 weeks)','Teresa Heit-Murray','$128 for 4 classes or $36 drop-in'],
+ [5,'Fri','9 to 10:30 am','9:00 am','Beginning / Continuing Yoga','Connie Zdenek','$65 for 4 classes or $20 a class'],
+ [6,'Sat','10:30 am to 12 pm','10:30 am','Iyengar Yoga, All Levels','Kathleen Wright','$80 for 4 classes or $25 a class']];
+var TEACH=[['Kathleen Wright','Founder and director. Certified Iyengar Yoga Teacher, Junior Intermediate level'],['Kristen Kepnick','Certified Iyengar Yoga Teacher'],['Jordan Burkhardt','Hatha and gentle vinyasa'],['Donna Prenta','Explore Yoga with Gentleness'],['Teresa Heit-Murray','Yoga with Scoliosis'],['Connie Zdenek','Beginning and continuing'],['Karry Wolf Anderson','Massage'],['Denyse Cholewa','Reiki']];
+
+/* Chat answers: approved facts only. k = keywords ('*' = word starts with, '~' = low weight), go = section to scroll to. Text only, no audio (Kenny's direction 2026-12-11). */
+var FAQ=[
+ {id:'hello',k:['hi','hello','hey','good morning','good afternoon','good evening','hiya'],a:'Hi there! Ask me about classes, times, prices, teachers or how to get started.',w:.6},
+ {id:'beginner',k:['begin*','beginer*','new to','first time','never done','first class','start*','intro*','newbie','no experience','new student','im new'],a:'Welcome! Beginners Iyengar Yoga with Kristen Kepnick runs Tuesdays, 5:45 to 6:45 pm, as a series: $120 for 8 weeks or $18 drop-in. It covers alignment, standing, seated and relaxing poses. Please contact the teacher before your first class.',go:'classes'},
+ {id:'times',k:['time*','schedule','when','hours','~open','today','tomorrow','monday','tuesday','wednesday','thursday','friday','saturday','sunday','morning','evening','weekend','tonight'],a:'This week: Tue 5:45 pm Beginners Iyengar and 7 pm Hatha/Gentle Vinyasa. Wed 9:45 am Explore Yoga with Gentleness and 7 pm Level 1 Iyengar. Thu 10 am Iyengar and 6:15 pm Yoga with Scoliosis. Fri 9 am Beginning/Continuing. Sat 10:30 am Iyengar All Levels. I\'ve scrolled you to the full schedule.',go:'schedule'},
+ {id:'price',k:['price*','cost*','how much','fee*','~rate*','drop in','dropin','drop-in','pay*','venmo','zelle','cash','check','membership*','pass*','credit','debit','expensive','cheap'],a:'Drop-ins run from $18 to $36 depending on the class, and most classes have a 4-class rate, for example $65 for 4 Level 1 classes. Every price is in the schedule. Pay at the start of the month by Venmo, Zelle, cash or check.',go:'schedule'},
+ {id:'where',k:['where','address','location','located','find you','directions','park*','metra','train','entrance','floor','map'],a:'140 North La Grange Road, Suite 17, on the 2nd floor. Enter from Brewster Avenue or the well-lit parking lot behind the building. It\'s two blocks north of the La Grange Metra station.',go:'visit',cta:['Open in Maps','https://www.google.com/maps/dir/?api=1&destination=140+North+La+Grange+Road+La+Grange+IL+60525']},
+ {id:'gentle',k:['gentle','senior*','older','elder*','slow','scoliosis','spine','back','injur*','pain','mobility','easy','arthritis','stiff'],a:'Try Explore Yoga with Gentleness (Wednesdays 9:45 am, 4 weeks, with Donna Prenta), Hatha/Gentle Vinyasa (Tuesdays 7 pm) or Yoga with Scoliosis (Thursdays 6:15 pm, 4 weeks, with Teresa Heit-Murray). Let the teacher know about any injuries before class.',go:'classes'},
+ {id:'teachers',k:['teacher*','instructor*','who teach*','teaches','teaching','kathleen','kristen','jordan','donna','teresa','connie','certified','certification','staff','qualified'],a:'Kathleen Wright founded the studio in 1983 and is a Certified Iyengar Yoga Teacher at the Junior Intermediate level. The team also includes Kristen Kepnick, Jordan Burkhardt, Donna Prenta, Teresa Heit-Murray and Connie Zdenek.',go:'teachers'},
+ {id:'iyengar',k:['iyengar','what is','style','alignment','method','props','hatha','vinyasa','difference'],a:'Iyengar yoga follows the method of BKS Iyengar: clear demonstrations, careful alignment and simple props that support less flexible students and give extra extension to advanced ones. Progress is gradual and steady.',go:'story'},
+ {id:'bring',k:['~bring','wear','eat','food','mat*','clothes','shoes','prepare','scent*','perfume','need to'],a:'Don\'t eat for at least an hour before class. Wear comfortable clothes, be ready for bare feet, skip scented products, and arrive 10 minutes early to check in.',go:'first'},
+ {id:'online',k:['online','zoom','virtual','from home','livestream','live stream'],a:'Level 1 Iyengar Yoga on Wednesdays lists a $14 Zoom rate. Ask the teacher about joining online.',go:'schedule'},
+ {id:'massage',k:['massage','reiki','healing','bodywork','therap*'],a:'Massage is available with Karry Wolf Anderson, and Reiki sessions with Denyse by appointment. Call or text to arrange a session.',go:'teachers',cta:['Call or text',TEL]},
+ {id:'history',k:['history','since','how long','founded','years','story','been open','owner','who owns'],a:'Garden of Yoga was founded by Kathleen Wright in 1983. Its first home was the Western Springs Recreation Center, and some of those first students still come to class today.',go:'story'},
+ {id:'book',k:['book*','reserve','sign up','sign me up','signup','register','enrol*','enroll*','join','spot','appointment','trial'],a:'You can reserve a spot right here: pick a day in the booking calendar and choose your class. I\'ve taken you there.',go:'book'},
+ {id:'contact',k:['contact','phone','call','text','email','talk','human','person','reach','number','speak'],a:'Call or text Kathleen on (708) 989-1329.',go:'visit',cta:['Call or text',TEL]},
+ {id:'kids',k:['kid*','child*','teen*','son','daughter','family','pregnan*','prenatal'],a:'Please ask the studio about classes for children, teens or pregnancy: call or text Kathleen on (708) 989-1329.',go:'book',cta:['Call or text',TEL]},
+ {id:'thanks',k:['thank*','thx','great','perfect','awesome','cool','ok','okay'],a:'You\'re welcome! Anything else I can help with?',w:.6}
+];
+var CHIPS=[['I\'m a beginner','beginner'],['Class times','times'],['Prices','price'],['Book a class','book'],['Gentle classes','gentle'],['Where do I park?','where'],['Who teaches?','teachers'],['What should I bring?','bring']];
+var FALLBACK='Good question. Kathleen can answer that best: call or text <a href="'+TEL+'">(708) 989-1329</a>.';
+
+function boot(){
+  var root=document.querySelector('[data-dm="goy"]');if(!root||root.dataset.ready)return true;root.dataset.ready='1';
+  try{init(root);}catch(e){root.classList.remove('js');if(window.console)console.error(e);}
+  return true;
+}
+function init(root){
+  root.classList.add('js');
+  var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $=function(s){return root.querySelector(s);},$$=function(s){return [].slice.call(root.querySelectorAll(s));};
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+
+  /* ticker + footer marquee */
+  var t1=TICKER.map(function(t){return '<span>'+esc(t)+'</span>'+LEAF;}).join('');$('[data-tk]').innerHTML='<div class="tkt">'+t1+'</div><div class="tkt" aria-hidden="true">'+t1+'</div>';
+  var mw='<span>Garden of Yoga '+LEAF+' <i>breathe</i> '+LEAF+' <i>grow</i> '+LEAF+'</span>';$('.mqt').innerHTML=mw+mw;
+
+  /* classes */
+  $('[data-classes]').innerHTML=CLASSES.map(function(c,i){return '<article class="card cl rv" style="--i:'+(i%3)+'"><figure><img src="'+PX(c.p)+'" alt="'+esc(c.a)+'" loading="lazy" decoding="async">'+(c.tag?'<span class="tag">'+esc(c.tag)+'</span>':'')+'</figure><div class="bd"><h3>'+esc(c.t)+'</h3><p>'+esc(c.x)+'</p><p class="meta"><b>When:</b> '+esc(c.m)+'</p><a class="more" href="#book">Book this class '+ARR+'</a></div></article>';}).join('');
+  /* schedule */
+  $('[data-sch]').innerHTML=SCH.map(function(r,i){return '<div class="card srow rv" style="--i:'+(i%4)+'"><span class="d">'+r[1]+'</span><span class="t">'+esc(r[2])+'</span><span class="c">'+esc(r[4])+'</span><span class="m">'+esc(r[5])+'</span><span class="p">'+esc(r[6])+'</span></div>';}).join('');
+  /* teachers */
+  $('[data-tg]').innerHTML=TEACH.map(function(t,i){var ini=t[0].split(' ').map(function(x){return x[0];}).slice(0,2).join('');return '<div class="card tc rv'+(i===0?' lead-t':'')+'" style="--i:'+(i%4)+'"><span class="av" aria-hidden="true">'+ini+'</span><div><b>'+esc(t[0])+'</b><small>'+esc(t[1])+'</small></div></div>';}).join('');
+
+  /* reveal on scroll */
+  $$('.rv').forEach(function(e){});
+  var revealAll=function(){$$('.rv,.ul,.hl').forEach(function(e){e.classList.add('in');});};
+  if('IntersectionObserver' in window&&!RM){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    $$('.rv').forEach(function(e){io.observe(e);});
+    var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io2.unobserve(e.target);}});},{threshold:.6});
+    $$('.ul,.hl').forEach(function(e){io2.observe(e);});
+  }else revealAll();
+  setTimeout(function(){$$('.hero .rv,.hero .ul').forEach(function(e){e.classList.add('in');});},60);
+
+  /* card spotlight */
+  root.addEventListener('pointermove',function(e){var c=e.target.closest&&e.target.closest('.card');if(!c)return;var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px');},{passive:true});
+
+  /* in-page links: scroll only if the target exists */
+  function go(id,flash){var t=document.getElementById(id);if(!t)return false;var y=t.getBoundingClientRect().top+scrollY-(innerWidth<900?62:72);scrollTo({top:Math.max(0,y),behavior:RM?'auto':'smooth'});if(flash){t.classList.remove('flash');void t.offsetWidth;}return true;}
+  root.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a||!root.contains(a))return;var id=a.getAttribute('href').slice(1);if(!id)return;if(id==='goy-top'){e.preventDefault();scrollTo({top:0,behavior:RM?'auto':'smooth'});closeMenu();return;}if(document.getElementById(id)){e.preventDefault();closeMenu();if(a.closest('.chat')&&innerWidth<900)closeChat();go(id);}});
+
+  /* menu */
+  var mo=$('[data-mo]'),lastF=null;
+  function openMenu(){lastF=document.activeElement;root.classList.add('menu-on');mo.setAttribute('aria-expanded','true');document.documentElement.style.overflow='hidden';setTimeout(function(){$('[data-mx]').focus();},50);}
+  function closeMenu(){if(!root.classList.contains('menu-on'))return;root.classList.remove('menu-on');mo.setAttribute('aria-expanded','false');document.documentElement.style.overflow='';if(lastF&&lastF.focus)lastF.focus();}
+  mo.addEventListener('click',openMenu);$('[data-mx]').addEventListener('click',closeMenu);
+
+  /* header + mobile bar state */
+  var hd=$('.hd'),hero=$('.hero'),book=$('#book');
+  function onS(){var hb=hero.getBoundingClientRect().bottom;hd.classList.toggle('fx',hb<80);root.classList.toggle('past',hb<140);
+    var b=book.getBoundingClientRect();root.classList.toggle('at-book',b.top<innerHeight*.75&&b.bottom>innerHeight*.25);}
+  addEventListener('scroll',onS,{passive:true});addEventListener('resize',onS);onS();
+
+  /* hero video: lightest file for the screen, skipped on data saver / reduced motion, paused off screen */
+  var v=$('.hv'),vp=$('[data-vp]'),userPaused=false;
+  (function(){var c=navigator.connection||{};if(RM||c.saveData||/2g/.test(c.effectiveType||'')){vp.hidden=true;return;}
+    var d=v.dataset,w=Math.max(screen.width||0,innerWidth)*Math.min(devicePixelRatio||1,2),src=innerWidth<=767?d.sd:(w<=1600?d.md:d.hd);
+    function start(){v.src=src;v.muted=true;v.addEventListener('playing',function(){v.classList.add('on');},{once:true});var p=v.play&&v.play();if(p&&p.catch)p.catch(function(){});
+      if('IntersectionObserver' in window)new IntersectionObserver(function(es){es.forEach(function(e){if(userPaused)return;if(e.isIntersecting){var q=v.play();if(q&&q.catch)q.catch(function(){});}else v.pause();});}).observe(v);}
+    if(document.readyState==='complete')setTimeout(start,120);else addEventListener('load',function(){setTimeout(start,120);});})();
+  vp.addEventListener('click',function(){userPaused=!userPaused;if(userPaused)v.pause();else{var q=v.play();if(q&&q.catch)q.catch(function(){});}vp.setAttribute('aria-pressed',userPaused);vp.setAttribute('aria-label',userPaused?'Play background video':'Pause background video');});
+
+  /* VSL modal */
+  var vm=$('.vmod'),vin=$('.vin'),vBtn=$('[data-vsl]');
+  vBtn.addEventListener('click',function(){var u=(vBtn.getAttribute('data-vsl')||'').trim();
+    vin.innerHTML=u?(/youtu|vimeo/.test(u)?'<iframe src="'+esc(u)+'" allow="autoplay; fullscreen" allowfullscreen title="Welcome video"></iframe>':'<video src="'+esc(u)+'" controls autoplay playsinline></video>'):'<div class="vnote"><b>Your welcome video plays here</b><p>On the live site, this is a short video from Kathleen that helps new students feel at home and book their first class. A phone video works perfectly.</p><a class="btn btn--leaf btn--sm" href="#book">Book a class</a></div>';
+    vm.hidden=false;document.documentElement.style.overflow='hidden';$('[data-vx]').focus();});
+  function vclose(){if(vm.hidden)return;vm.hidden=true;vin.innerHTML='';document.documentElement.style.overflow='';vBtn.focus();}
+  $('[data-vx]').addEventListener('click',vclose);vm.addEventListener('click',function(e){if(e.target===vm||e.target.closest('.vnote a'))vclose();});
+
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){if(!vm.hidden)vclose();else if(root.classList.contains('menu-on'))closeMenu();else if(root.classList.contains('chat-on'))closeChat();}});
+
+  /* booking calendar (GHL widget format). Shows the real weekly classes for the chosen weekday. Concept only: nothing is sent. */
+  (function(){var bk=$('[data-bk]');var q=function(s){return bk.querySelector(s);};
+    var MN=['January','February','March','April','May','June','July','August','September','October','November','December'],DN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+    var now=new Date();now.setHours(0,0,0,0);now.setDate(now.getDate()+1);var max=new Date(now);max.setDate(max.getDate()+45);
+    var cur=new Date(now.getFullYear(),now.getMonth(),1),sel=null,pick=null;
+    var bm=q('[data-bm]'),bd=q('[data-bd]'),bt=q('[data-bt]'),s1=q('[data-bs1]'),s2=q('[data-bs2]'),ok=q('[data-bok]');
+    function classes(d){return SCH.filter(function(r){return r[0]===d.getDay();});}
+    function open(d){return d>=now&&d<=max&&classes(d).length>0;}
+    function first(){var d=new Date(now);for(var i=0;i<60;i++){if(open(d))return d;d.setDate(d.getDate()+1);}return null;}
+    function draw(){bm.textContent=MN[cur.getMonth()]+' '+cur.getFullYear();bd.innerHTML='';var off=cur.getDay(),n=new Date(cur.getFullYear(),cur.getMonth()+1,0).getDate();
+      for(var i=0;i<off;i++)bd.appendChild(document.createElement('span'));
+      for(var dd=1;dd<=n;dd++){(function(d){var b=document.createElement('button');b.type='button';b.textContent=d.getDate();b.setAttribute('aria-label',DN[d.getDay()]+' '+MN[d.getMonth()]+' '+d.getDate());
+        if(!open(d))b.disabled=true;else b.className='opn';if(sel&&d.getTime()===sel.getTime()){b.classList.add('on');b.setAttribute('aria-pressed','true');}
+        b.addEventListener('click',function(){sel=d;pick=null;draw();slots();});bd.appendChild(b);})(new Date(cur.getFullYear(),cur.getMonth(),dd));}
+      q('[data-bp]').disabled=cur<=new Date(now.getFullYear(),now.getMonth(),1);q('[data-bn]').disabled=cur.getFullYear()*12+cur.getMonth()>=max.getFullYear()*12+max.getMonth();}
+    function slots(){q('[data-bdl]').textContent=DN[sel.getDay()]+', '+MN[sel.getMonth()].slice(0,3)+' '+sel.getDate();bt.innerHTML='';
+      classes(sel).forEach(function(r){var w=document.createElement('div');w.className='gSlot';var b=document.createElement('button');b.type='button';b.innerHTML=esc(r[3])+'<small>'+esc(r[4])+'</small>';
+        var nx=document.createElement('button');nx.type='button';nx.className='gNext';nx.textContent='Continue';
+        b.addEventListener('click',function(){pick=r;[].forEach.call(bt.children,function(x){x.classList.toggle('on',x===w);});});
+        nx.addEventListener('click',function(){s1.hidden=true;s2.hidden=false;q('[data-bpick]').textContent=r[4]+', '+DN[sel.getDay()]+' '+MN[sel.getMonth()]+' '+sel.getDate()+' at '+r[3]+' with '+r[5];var f=q('[data-f="first"]');if(f)f.focus({preventScroll:true});});
+        w.appendChild(b);w.appendChild(nx);bt.appendChild(w);});}
+    q('[data-bp]').addEventListener('click',function(){cur=new Date(cur.getFullYear(),cur.getMonth()-1,1);draw();});
+    q('[data-bn]').addEventListener('click',function(){cur=new Date(cur.getFullYear(),cur.getMonth()+1,1);draw();});
+    q('[data-bback]').addEventListener('click',function(){s2.hidden=true;s1.hidden=false;});
+    q('[data-bgo]').addEventListener('click',function(){var good=true;['first','last','phone','email'].forEach(function(k){var i=q('[data-f="'+k+'"]'),val=i.value.trim(),bad=!val||(k==='email'&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val))||(k==='phone'&&val.replace(/\D/g,'').length<7);i.classList.toggle('bad',bad);if(bad)good=false;});
+      q('[data-berr]').hidden=good;if(!good)return;
+      s2.hidden=true;ok.hidden=false;q('[data-bsum]').textContent=pick[4]+' for '+q('[data-f="first"]').value.trim()+', '+DN[sel.getDay()]+' '+MN[sel.getMonth()]+' '+sel.getDate()+' at '+pick[3]+' with '+pick[5]+'.';});
+    sel=first();if(sel)cur=new Date(sel.getFullYear(),sel.getMonth(),1);draw();if(sel)slots();})();
+
+  var y=$('[data-y]');if(y)y.textContent=new Date().getFullYear();
+
+  /* chat: keyword matching only, text only */
+  var log=$('.cl2'),inp=$('.ci input'),started=false;
+  $('[data-chips]').innerHTML=CHIPS.map(function(c){return '<button type="button" data-k="'+c[1]+'">'+esc(c[0])+'</button>';}).join('');
+  function norm(s){return ' '+String(s).toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim()+' ';}
+  function score(q,f){var s=0,words=q.trim().split(' ');f.k.forEach(function(k){var w=1;if(k[0]==='~'){w=.45;k=k.slice(1);}
+      if(k.slice(-1)==='*'){var p=k.slice(0,-1);if(p.indexOf(' ')>-1?q.indexOf(' '+p)>-1:words.some(function(x){return x.indexOf(p)===0;}))s+=w;}
+      else if(k.indexOf(' ')>-1){if(q.indexOf(' '+k+' ')>-1)s+=w*1.4;}
+      else if(q.indexOf(' '+k+' ')>-1)s+=w;});return s*(f.w||1);}
+  function match(raw){var q=norm(raw),best=null,bs=0;FAQ.forEach(function(f){var s=score(q,f);if(s>bs){bs=s;best=f;}});return bs>=.45?best:null;}
+  function add(html,who,isHtml){var d=document.createElement('div');d.className='msg '+who;if(isHtml)d.innerHTML=html;else d.textContent=html;log.appendChild(d);log.scrollTop=log.scrollHeight;return d;}
+  function reply(f){var t=add('<i></i><i></i><i></i>','b typ',true);
+    setTimeout(function(){t.remove();var a=f?f.a:FALLBACK,acts='';
+      if(f&&f.cta)acts+='<a class="ca'+(f.go==='book'?'':' o')+'" href="'+esc(f.cta[1])+'"'+(/^http/.test(f.cta[1])?' target="_blank" rel="noopener"':'')+'>'+esc(f.cta[0])+'</a>';
+      if(!f||f.id!=='book')acts+='<a class="ca" href="#book">Book a class</a>';
+      add(esc(a).replace(/&lt;a href=&quot;(tel:[^&]+)&quot;&gt;([^&]+)&lt;\/a&gt;/,'<a href="$1">$2</a>')+'<div class="ma">'+acts+'</div>','b',true);
+      root.dataset.lastAnswer=f?f.id:'none';
+      if(f&&f.go){setTimeout(function(){go(f.go,true);var t2=document.getElementById(f.go);if(t2){t2.classList.add('flash');}},RM?0:450);}
+    },RM?0:650);}
+  function ask(q,id){q=(q||'').trim();if(!q)return;add(q,'u');var f=id?FAQ.filter(function(x){return x.id===id;})[0]:match(q);reply(f);}
+  function openChat(){root.classList.add('chat-on');if(!started){started=true;add('Hi! I\'m here for Garden of Yoga. Ask me about classes, times, prices, teachers or your first visit.','b');}setTimeout(function(){if(innerWidth>=900)inp.focus();},300);}
+  function closeChat(){root.classList.remove('chat-on');}
+  $('[data-co]').addEventListener('click',openChat);$('[data-cx]').addEventListener('click',closeChat);
+  $('[data-cs]').addEventListener('click',function(){ask(inp.value);inp.value='';});
+  inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();ask(inp.value);inp.value='';}});
+  $('[data-chips]').addEventListener('click',function(e){var b=e.target.closest('button');if(b)ask(b.textContent,b.getAttribute('data-k'));});
+  /* deep link: #faq or #faq?q=question opens the chat */
+  function deep(){var h=decodeURIComponent(location.hash||'');if(h.indexOf('#faq')===0){openChat();var m=h.match(/\?q=(.+)$/);if(m)ask(m[1].replace(/\+/g,' '));}}
+  deep();addEventListener('hashchange',deep);
+  root._goy={match:function(q){var f=match(q);return f?f.id:'none';},ask:ask,openChat:openChat};
+}
+if(!boot()){}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);
+addEventListener('load',boot);var tries=0,iv=setInterval(function(){tries++;if(document.querySelector('[data-dm="goy"]')&&document.querySelector('[data-dm="goy"]').dataset.ready||tries>40){clearInterval(iv);return;}boot();},150);
+})();
+</script>
+</div>
+</body>
+</html>
